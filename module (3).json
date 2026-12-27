@@ -1,0 +1,22 @@
+{
+  "id": "icespire-ledger",
+  "title": "The Icespire Ledger — Terms & Conditions Apply",
+  "description": "Prepare quests, reveal trophy hunts and pin party contracts in a shared quest log.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Icespire Ledger"
+    }
+  ],
+  "esmodules": [
+    "ledger.js"
+  ],
+  "url": "https://github.com/timberpruett/icespire-ledger",
+  "manifest": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/module.json",
+  "download": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/icespire-ledger-1.0.0.zip"
+}
