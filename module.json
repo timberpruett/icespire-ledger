@@ -1,8 +1,8 @@
 {
   "id": "icespire-ledger",
   "title": "Golden Bell \u2014 The Icespire Ledger",
-  "description": "Phandalin Branch \u2022 Employee handbook, assignments, dispatches and trophy clues.",
-  "version": "1.1.0",
+  "description": "Phandalin Branch \u2022 Employee handbook, assignments, dispatches, trophy clues and interactive trophy wall.",
+  "version": "1.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,5 +18,5 @@
   ],
   "url": "https://github.com/timberpruett/icespire-ledger",
   "manifest": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/module.json",
-  "download": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/icespire-ledger-1.1.0.zip"
+  "download": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/icespire-ledger-1.2.0.zip"
 }
