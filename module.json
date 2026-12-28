@@ -1,8 +1,8 @@
 {
   "id": "icespire-ledger",
   "title": "Golden Bell \u2014 The Icespire Ledger",
-  "description": "Explore the Golden Bell branch office in Phandalin. Assignments, trophy wall, mail, people, payroll and treasury with optional GM Desk integration. Harptos calendar and branch scheduling. GM session dashboard integration. Private dragon activity tracking and advisory drafts. Regional activity, quest reviews and rumor drafts.",
-  "version": "1.11.0",
+  "description": "Explore the Golden Bell branch office in Phandalin. Assignments, trophy wall, mail, people, payroll and treasury with optional GM Desk integration. Harptos calendar and branch scheduling. GM session dashboard integration. Private dragon activity tracking and advisory drafts. Regional activity, quest reviews and rumor drafts. Branch reputation and corporate standing.",
+  "version": "1.12.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,5 +18,5 @@
   ],
   "url": "https://github.com/timberpruett/icespire-ledger",
   "manifest": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/module.json",
-  "download": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/icespire-ledger-1.11.0.zip"
+  "download": "https://raw.githubusercontent.com/timberpruett/icespire-ledger/main/icespire-ledger-1.12.0.zip"
 }
